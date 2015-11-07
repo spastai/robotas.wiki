@@ -1,0 +1,1 @@
+Paprasta lemputė ir baterija
